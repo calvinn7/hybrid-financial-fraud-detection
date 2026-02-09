@@ -1,0 +1,387 @@
+[
+    {
+        "alert_id": "ALERT_85a73370",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_46950",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 1.2081,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "structuring_amount_deviation",
+                "just_below_threshold"
+            ],
+            "reasoning_trace": "Amount vector anomaly. Recent activity of $4997.90 deviates from established profile and exhibits patterns of threshold avoidance."
+        },
+        "context": {
+            "kyc_date": "2026-01-17 23:10:51.000454",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-06 06:14:51.000454",
+                    "amount": 4997.9,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-06 06:15:57.000454",
+                    "amount": 4997.9,
+                    "txn_type": "WITHDRAWAL"
+                }
+            ]
+        },
+        "internal_classification": "Structuring / Whale"
+    },
+    {
+        "alert_id": "ALERT_f568eedc",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_47639",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 1.2076,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "structuring_amount_deviation",
+                "just_below_threshold"
+            ],
+            "reasoning_trace": "Amount vector anomaly. Recent activity of $4986.19 deviates from established profile and exhibits patterns of threshold avoidance."
+        },
+        "context": {
+            "kyc_date": "2026-02-03 03:12:51.005968",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-04 06:14:51.005968",
+                    "amount": 4986.19,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-04 06:15:35.005968",
+                    "amount": 4986.19,
+                    "txn_type": "WITHDRAWAL"
+                }
+            ]
+        },
+        "internal_classification": "Structuring / Whale"
+    },
+    {
+        "alert_id": "ALERT_e9ff458a",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_46315",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 1.2077,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "structuring_amount_deviation",
+                "just_below_threshold"
+            ],
+            "reasoning_trace": "Amount vector anomaly. Recent activity of $4984.79 deviates from established profile and exhibits patterns of threshold avoidance."
+        },
+        "context": {
+            "kyc_date": "2026-01-17 14:26:50.995791",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-06 06:14:50.995791",
+                    "amount": 4984.79,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-06 06:15:24.995791",
+                    "amount": 4984.79,
+                    "txn_type": "WITHDRAWAL"
+                }
+            ]
+        },
+        "internal_classification": "Structuring / Whale"
+    },
+    {
+        "alert_id": "ALERT_19facb33",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_13419",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 0.7761,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "balance_depletion",
+                "inconsistent_balance_growth"
+            ],
+            "reasoning_trace": "Balance trajectory anomaly. Account exhibits a high outflow-to-inflow ratio ($269.29 out vs $105.63 in) within the current transaction window."
+        },
+        "context": {
+            "kyc_date": "2026-01-16 16:37:46.874529",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-03-05 04:33:46.874529",
+                    "amount": 90.47,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-03-05 07:24:46.874529",
+                    "amount": 56.22,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-03-07 03:18:46.874529",
+                    "amount": 35.87,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-03-07 18:43:46.874529",
+                    "amount": 86.73,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-03-08 12:41:46.874529",
+                    "amount": 105.63,
+                    "txn_type": "DEPOSIT"
+                }
+            ]
+        },
+        "internal_classification": "Account Emptying (The Siphon)"
+    },
+    {
+        "alert_id": "ALERT_90de3b77",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_29618",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 0.6621,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "balance_depletion",
+                "inconsistent_balance_growth"
+            ],
+            "reasoning_trace": "Balance trajectory anomaly. Account exhibits a high outflow-to-inflow ratio ($626.18 out vs $836.41 in) within the current transaction window."
+        },
+        "context": {
+            "kyc_date": "2026-01-24 01:00:49.145477",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-25 07:14:49.145477",
+                    "amount": 337.74,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-02-26 15:56:49.145477",
+                    "amount": 169.04,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-02-27 00:40:49.145477",
+                    "amount": 836.41,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-28 16:03:49.145477",
+                    "amount": 47.64,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-03-01 05:11:49.145477",
+                    "amount": 71.76,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Account Emptying (The Siphon)"
+    },
+    {
+        "alert_id": "ALERT_6a65043b",
+        "timestamp": "2026-02-07T07:08:5100Z",
+        "entity_id": "User_2388",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 0.6762,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "balance_depletion",
+                "inconsistent_balance_growth"
+            ],
+            "reasoning_trace": "Balance trajectory anomaly. Account exhibits a high outflow-to-inflow ratio ($1003.44 out vs $1697.79 in) within the current transaction window."
+        },
+        "context": {
+            "kyc_date": "2026-01-11 03:50:45.147763",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-18 11:21:45.147763",
+                    "amount": 997.38,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-19 08:33:45.147763",
+                    "amount": 684.07,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-02-21 04:57:45.147763",
+                    "amount": 168.21,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-02-22 03:05:45.147763",
+                    "amount": 151.16,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-02-23 17:29:45.147763",
+                    "amount": 700.41,
+                    "txn_type": "DEPOSIT"
+                }
+            ]
+        },
+        "internal_classification": "Account Emptying (The Siphon)"
+    },
+    {
+        "alert_id": "ALERT_b243b28a",
+        "timestamp": "2026-02-07T07:08:5200Z",
+        "entity_id": "User_48945",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 2.2496,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "rapid_turnover_ratio",
+                "time_log_anomaly"
+            ],
+            "reasoning_trace": "High-velocity anomaly. User processed 4 transactions with an average gap of 8400.0s. Total window turnover: $1573.97."
+        },
+        "context": {
+            "kyc_date": "2026-02-02 20:09:51.024732",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-05 06:14:51.024732",
+                    "amount": 1190.69,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-05 07:14:51.024732",
+                    "amount": 109.79,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 08:14:51.024732",
+                    "amount": 137.74,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 13:14:51.024732",
+                    "amount": 135.75,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "High-Velocity Laundering (The Washer)"
+    },
+    {
+        "alert_id": "ALERT_ba490dc1",
+        "timestamp": "2026-02-07T07:08:5200Z",
+        "entity_id": "User_49749",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 2.2374,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "rapid_turnover_ratio",
+                "time_log_anomaly"
+            ],
+            "reasoning_trace": "High-velocity anomaly. User processed 4 transactions with an average gap of 14400.0s. Total window turnover: $1578.89."
+        },
+        "context": {
+            "kyc_date": "2026-01-30 17:40:51.037022",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-05 06:14:51.037022",
+                    "amount": 1178.18,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-05 09:14:51.037022",
+                    "amount": 120.22,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 14:14:51.037022",
+                    "amount": 140.11,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 18:14:51.037022",
+                    "amount": 140.38,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "High-Velocity Laundering (The Washer)"
+    },
+    {
+        "alert_id": "ALERT_07c6a790",
+        "timestamp": "2026-02-07T07:08:5200Z",
+        "entity_id": "User_48111",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 2.2508,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "rapid_turnover_ratio",
+                "time_log_anomaly"
+            ],
+            "reasoning_trace": "High-velocity anomaly. User processed 4 transactions with an average gap of 8400.0s. Total window turnover: $1566.40."
+        },
+        "context": {
+            "kyc_date": "2026-01-06 20:56:51.012392",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-05 06:14:51.012392",
+                    "amount": 1191.84,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-05 11:14:51.012392",
+                    "amount": 113.93,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 12:14:51.012392",
+                    "amount": 134.18,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-05 13:14:51.012392",
+                    "amount": 126.45,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "High-Velocity Laundering (The Washer)"
+    },
+    {
+        "alert_id": "ALERT_0c0c097e",
+        "timestamp": "2026-02-07T07:08:5200Z",
+        "entity_id": "User_47487",
+        "model_signals": {
+            "model_type": "LSTM Autoencoder (Deep Trace)",
+            "anomaly_score": 1.2076,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "structuring_amount_deviation",
+                "just_below_threshold"
+            ],
+            "reasoning_trace": "Amount vector anomaly. Recent activity of $4984.79 deviates from established profile and exhibits patterns of threshold avoidance."
+        },
+        "context": {
+            "kyc_date": "2026-02-01 11:09:51.004739",
+            "triggered_transactions": [
+                {
+                    "timestamp": "2026-02-03 06:14:51.004739",
+                    "amount": 4984.79,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-03 06:15:34.004739",
+                    "amount": 4984.79,
+                    "txn_type": "WITHDRAWAL"
+                }
+            ]
+        },
+        "internal_classification": "Structuring / Whale"
+    }
+]

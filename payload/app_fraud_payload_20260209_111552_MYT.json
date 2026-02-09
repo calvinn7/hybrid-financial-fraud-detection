@@ -1,0 +1,842 @@
+[
+    {
+        "alert_id": "APP_8f3fc3ee",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_718",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0503,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'device_35046' with 4 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-11-22 07:38:12.012218",
+            "applicant_details": {
+                "age": 60,
+                "income": 35473,
+                "country": "UK",
+                "device_id": "device_35046"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-01-17 07:38:12.012218",
+                    "amount": 892.28,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-01-18 10:02:12.012218",
+                    "amount": 703.44,
+                    "txn_type": "WITHDRAWAL"
+                },
+                {
+                    "timestamp": "2026-01-19 01:45:12.012218",
+                    "amount": 99.05,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_15a289b6",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_24299",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0498,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'device_7227' with 6 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-11-12 05:39:18.824959",
+            "applicant_details": {
+                "age": 59,
+                "income": 52903,
+                "country": "UK",
+                "device_id": "device_7227"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-01-21 08:39:18.824959",
+                    "amount": 755.26,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-01-22 05:51:18.824959",
+                    "amount": 74.73,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-01-22 11:02:18.824959",
+                    "amount": 70.73,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_2bf8e874",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_47882",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0468,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-05 19:05:22.167230",
+            "applicant_details": {
+                "age": 18,
+                "income": 4957,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.167230",
+                    "amount": 982.53,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 07:05:22.167230",
+                    "amount": 92.97,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 11:05:22.167230",
+                    "amount": 133.71,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_acb71f8a",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_49303",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0468,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-11-28 11:05:22.195757",
+            "applicant_details": {
+                "age": 18,
+                "income": 4913,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.195757",
+                    "amount": 825.74,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 05:05:22.195757",
+                    "amount": 121.0,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.195757",
+                    "amount": 81.64,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_b851631b",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_48711",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0468,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-21 23:05:22.184128",
+            "applicant_details": {
+                "age": 18,
+                "income": 4908,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.184128",
+                    "amount": 1089.36,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 06:05:22.184128",
+                    "amount": 111.84,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.184128",
+                    "amount": 101.13,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_59f5e6cd",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_49368",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0464,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-26 08:05:22.197045",
+            "applicant_details": {
+                "age": 18,
+                "income": 4752,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.197045",
+                    "amount": 1031.09,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 04:05:22.197045",
+                    "amount": 118.68,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 08:05:22.197045",
+                    "amount": 123.21,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_48b42d4a",
+        "timestamp": "2026-02-09T11:15:50+08:00",
+        "entity_id": "User_48463",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0464,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-05 11:05:22.179223",
+            "applicant_details": {
+                "age": 18,
+                "income": 4748,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.179223",
+                    "amount": 857.21,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 04:05:22.179223",
+                    "amount": 69.29,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 05:05:22.179223",
+                    "amount": 140.56,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_3f3309d0",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48981",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0445,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-08 22:05:22.189402",
+            "applicant_details": {
+                "age": 18,
+                "income": 4711,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.189402",
+                    "amount": 813.29,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 04:05:22.189402",
+                    "amount": 63.48,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 09:05:22.189402",
+                    "amount": 137.14,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_f494c268",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48541",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0439,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-22 19:05:22.180755",
+            "applicant_details": {
+                "age": 18,
+                "income": 1058,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.180755",
+                    "amount": 1007.53,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 08:05:22.180755",
+                    "amount": 92.12,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 12:05:22.180755",
+                    "amount": 126.32,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_3b8b4d04",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_49802",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0439,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-04 19:05:22.206014",
+            "applicant_details": {
+                "age": 18,
+                "income": 1008,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.206014",
+                    "amount": 1001.03,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 04:05:22.206014",
+                    "amount": 101.38,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 07:05:22.206014",
+                    "amount": 74.03,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_f8f23b7d",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_47852",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0435,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-04 06:05:22.166643",
+            "applicant_details": {
+                "age": 18,
+                "income": 1100,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.166643",
+                    "amount": 831.4,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 08:05:22.166643",
+                    "amount": 141.67,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 13:05:22.166643",
+                    "amount": 93.79,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_8ed94f4e",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_49969",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0435,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-10 21:05:22.209268",
+            "applicant_details": {
+                "age": 18,
+                "income": 1087,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.209268",
+                    "amount": 984.46,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 07:05:22.209268",
+                    "amount": 132.14,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.209268",
+                    "amount": 120.57,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_9d65398a",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48019",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0431,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-11-20 22:05:22.169907",
+            "applicant_details": {
+                "age": 18,
+                "income": 1254,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.169907",
+                    "amount": 1157.5,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 06:05:22.169907",
+                    "amount": 142.12,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.169907",
+                    "amount": 68.58,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_31b9651e",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_47778",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0409,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-31 19:05:22.165185",
+            "applicant_details": {
+                "age": 19,
+                "income": 4882,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.165185",
+                    "amount": 1024.43,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 06:05:22.165185",
+                    "amount": 87.13,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.165185",
+                    "amount": 63.07,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_f7b75c95",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_47996",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0409,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-16 03:05:22.169457",
+            "applicant_details": {
+                "age": 19,
+                "income": 4918,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.169457",
+                    "amount": 874.84,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 04:05:22.169457",
+                    "amount": 135.61,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 05:05:22.169457",
+                    "amount": 123.98,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_934468ba",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48451",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0409,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-26 23:05:22.178986",
+            "applicant_details": {
+                "age": 19,
+                "income": 4869,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.178986",
+                    "amount": 1033.76,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 08:05:22.178986",
+                    "amount": 117.82,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 10:05:22.178986",
+                    "amount": 58.4,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_d3c3d619",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48835",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0408,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2026-01-30 08:05:22.186548",
+            "applicant_details": {
+                "age": 18,
+                "income": 1394,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.186548",
+                    "amount": 1095.29,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 05:05:22.186548",
+                    "amount": 83.08,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 06:05:22.186548",
+                    "amount": 103.76,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_f8fedd1f",
+        "timestamp": "2026-02-09T11:15:51+08:00",
+        "entity_id": "User_48644",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0408,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-13 09:05:22.182797",
+            "applicant_details": {
+                "age": 18,
+                "income": 1309,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.182797",
+                    "amount": 804.09,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 07:05:22.182797",
+                    "amount": 116.77,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 09:05:22.182797",
+                    "amount": 67.35,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_1e53255e",
+        "timestamp": "2026-02-09T11:15:52+08:00",
+        "entity_id": "User_49682",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0408,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-12-22 08:05:22.203668",
+            "applicant_details": {
+                "age": 18,
+                "income": 1345,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.203668",
+                    "amount": 1051.73,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 05:05:22.203668",
+                    "amount": 114.77,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 08:05:22.203668",
+                    "amount": 118.19,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    },
+    {
+        "alert_id": "APP_4f0aba87",
+        "timestamp": "2026-02-09T11:15:52+08:00",
+        "entity_id": "User_47896",
+        "model_signals": {
+            "model_type": "Isolation Forest (Application Risk)",
+            "anomaly_score": 0.0408,
+            "risk_level": "CRITICAL",
+            "top_features": [
+                "device_id_collision",
+                "identity_clustering"
+            ],
+            "reasoning_trace": "Identity Cluster detected. This account shares Signup Device 'deviceID_application_bot_net_001' with 2250 other entities. This pattern is indicative of a coordinated bot-net or a fraud-ring operating at the application level."
+        },
+        "context": {
+            "kyc_date": "2025-11-20 07:05:22.167503",
+            "applicant_details": {
+                "age": 18,
+                "income": 1319,
+                "country": "VN",
+                "device_id": "deviceID_application_bot_net_001"
+            },
+            "post_signup_activity": [
+                {
+                    "timestamp": "2026-02-07 03:05:22.167503",
+                    "amount": 817.13,
+                    "txn_type": "DEPOSIT"
+                },
+                {
+                    "timestamp": "2026-02-07 06:05:22.167503",
+                    "amount": 91.32,
+                    "txn_type": "TRADE"
+                },
+                {
+                    "timestamp": "2026-02-07 07:05:22.167503",
+                    "amount": 90.23,
+                    "txn_type": "TRADE"
+                }
+            ]
+        },
+        "internal_classification": "Coordinated Bot Ring"
+    }
+]
